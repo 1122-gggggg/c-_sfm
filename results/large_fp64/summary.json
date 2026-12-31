@@ -1,0 +1,22 @@
+{
+  "backend": "cuda-optimized",
+  "loss": "huber",
+  "preconditioner": "schur-jacobi",
+  "scalar_bits": 64,
+  "num_cameras": 1000,
+  "num_points": 200000,
+  "num_observations": 1000000,
+  "converged": false,
+  "termination_reason": "MaxIterations",
+  "initial_objective": 78414837.6,
+  "final_objective": 3074427.69,
+  "initial_rmse": 45.7133019,
+  "final_rmse": 7.77241335,
+  "num_iterations": 10,
+  "num_accepted_steps": 10,
+  "num_rejected_steps": 8,
+  "total_time_ms": 11301.9011,
+  "h2d_transfer_ms": 36.4245,
+  "d2h_transfer_ms": 3.1155,
+  "peak_vram_bytes": 290984440
+}

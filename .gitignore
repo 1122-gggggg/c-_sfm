@@ -1,0 +1,28 @@
+# Build directories
+build/
+build_*/
+cmake-build-*/
+
+# Generated large datasets (keep small sample)
+datasets/*.txt
+!datasets/sample.txt
+
+# Profiling traces and temporary solve dumps
+results/*.nsys-rep
+results/*.sqlite
+results/nsys_tmp/
+results/nsys_opt_tmp/
+
+# Large generated point clouds and BAL dumps (>1 MB); keep CSV/JSON logs and small sample PLYs
+results/*/*.ply
+results/*/*.txt
+!results/sample_solve/*.ply
+!results/sample_solve/*.txt
+
+# IDE / OS
+.vs/
+.vscode/
+*.user
+*.suo
+*.log
+.DS_Store
